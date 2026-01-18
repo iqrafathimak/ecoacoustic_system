@@ -1,0 +1,82 @@
+
+ECO-ACOUSTIC ANOMALY DETECTION USING AI
+========================================
+Final Project Report
+Generated: 2026-01-18 21:09:19
+
+PROJECT OVERVIEW
+----------------
+This project developed an AI-powered system for detecting anomalies in 
+ecosystem soundscapes using acoustic indices and machine learning.
+
+DATASET SUMMARY
+---------------
+• Total Samples: 1415
+• Healthy Samples: 714
+• Anomaly Samples: 701
+• Audio Duration: 5 seconds per sample
+• Sample Rate: 22050 Hz
+
+FEATURES EXTRACTED
+------------------
+• aci
+• bi
+• ndsi
+• spectral_centroid
+• spectral_bandwidth
+• zcr
+• rms
+
+MODEL PERFORMANCE
+-----------------
+Best Model: Random Forest
+
+Performance Metrics:
+• Accuracy: 0.8657
+• Precision: 0.8523
+• Recall: 0.8881
+• F1-Score: 0.8699
+• ROC-AUC: 0.9107
+
+MODEL COMPARISON
+----------------
+
+Random Forest:
+  Accuracy: 0.8657
+  F1-Score: 0.8699
+
+SVM:
+  Accuracy: 0.8198
+  F1-Score: 0.8247
+
+Logistic Regression:
+  Accuracy: 0.7102
+  F1-Score: 0.7071
+
+Gradient Boosting:
+  Accuracy: 0.8269
+  F1-Score: 0.8316
+
+KNN:
+  Accuracy: 0.8233
+  F1-Score: 0.8162
+
+KEY FINDINGS
+------------
+1. Bioacoustic Index (BI) was the most discriminative feature
+2. Random Forest performed best with 86.6% accuracy
+3. System can reliably distinguish healthy vs disturbed ecosystems
+4. Model achieves good balance between precision and recall
+
+CONCLUSION
+----------
+The developed system successfully detects acoustic anomalies with 
+86.6% accuracy, demonstrating the potential of 
+AI-powered eco-acoustic monitoring for environmental conservation.
+
+FILES GENERATED
+---------------
+1. models/best_model_Random_Forest.pkl - Trained model
+2. models/scaler.pkl - Feature scaler
+3. anomaly_detector.py - Ready-to-use detection system
+4. results/ - All evaluation plots and metrics

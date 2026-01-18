@@ -1,0 +1,17 @@
+{
+    "features": [
+        "aci",
+        "bi",
+        "ndsi",
+        "spectral_centroid",
+        "spectral_bandwidth",
+        "zcr",
+        "rms"
+    ],
+    "feature_count": 7,
+    "model_name": "Random Forest",
+    "classes": [
+        "anomaly",
+        "healthy"
+    ]
+}
